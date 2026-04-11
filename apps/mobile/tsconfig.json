@@ -2,7 +2,10 @@
   "extends": "expo/tsconfig.base",
   "compilerOptions": {
     "strict": true,
+    "moduleResolution": "Bundler",
     "paths": {
+      "@paya/ui": ["../../packages/ui/src/index.ts"],
+      "@paya/ui/*": ["../../packages/ui/src/*"],
       "@/*": [
         "./src/*"
       ],

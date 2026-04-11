@@ -16,9 +16,11 @@
   "engines": {
     "node": ">=18"
   },
-  "packageManager": "bun@1.3.11",
-  "workspaces": [
-    "apps/*",
-    "packages/*"
-  ]
+  "packageManager": "pnpm@10.28.1",
+  "dependencies": {
+    "@tamagui/babel-plugin": "2.0.0-rc.38",
+    "@tamagui/config": "2.0.0-rc.38",
+    "@tamagui/core": "2.0.0-rc.38",
+    "tamagui": "2.0.0-rc.38"
+  }
 }
